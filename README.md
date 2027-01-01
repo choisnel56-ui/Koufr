@@ -29,7 +29,11 @@
 
 ## Installation
 
-Il faut Windows 10 ou 11. Koufr tient en un seul fichier, `Koufr.exe`, et utilise .NET Framework 4.8, déjà présent dans Windows. Le coffre est créé à côté du programme.
+1. Téléchargez `Koufr.exe` depuis la [dernière version](https://github.com/choisnel56-ui/Koufr/releases/latest).
+2. Mettez-le dans un dossier à lui : le coffre est créé à côté du programme.
+3. Lancez-le et choisissez votre code.
+
+Il faut Windows 10 ou 11, avec .NET Framework 4.8, normalement déjà présent. Le programme n'est pas signé : Windows affiche un avertissement au premier lancement. L'empreinte SHA-256 du fichier est donnée avec chaque version.
 
 Pour le fabriquer vous-même, aucun outil de développement n'est nécessaire : Windows fournit le compilateur. Dans Git Bash, avec Python installé :
 
